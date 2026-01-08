@@ -1,0 +1,8 @@
+1/1/26
+- Wrote inital code to allocate and free module struct
+* Must get VM on mac to compile module code
+* Must download LDD3 sample to VM
+1/8/26
+- Abandon VM on mac as M1 chip makes emulator difficult
+- loading and unloading module from ubuntu vm
+- verifying no memory leak
